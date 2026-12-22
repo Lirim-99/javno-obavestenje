@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Javno obaveštenje: nerešen poslovni spor i spor oko plaćanja</title>
+<meta name="description" content="Izjava programera o nerešenom poslovnom sporu i sporu oko plaćanja. Ovo nije zvanični sajt firme Swiss Fassade DOO.">
+<meta name="theme-color" content="#0d0f11">
+<link rel="preload" href="assets/plex-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/plex-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:,">
+<style>
+@font-face{font-family:"IBM Plex Sans";font-weight:300 700;font-display:swap;src:url(assets/plex-latin-ext.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Sans";font-weight:300 700;font-display:swap;src:url(assets/plex-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
+:root{--night:#0d0f11;--chalk:#f1eee6;--lamp:#ffcf5a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--night);color:var(--chalk);font:400 20px/1.5 "IBM Plex Sans","Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,p{margin:0}
+#stage{position:fixed;inset:0;width:100%;height:100vh;height:100lvh;pointer-events:none;z-index:0}
+.hero{min-height:100vh;min-height:100svh;padding:4vh 4vw 5vh;display:flex;flex-direction:column;justify-content:space-between;gap:32px}
+h1{font-weight:700;font-size:min(17vw,42vh);line-height:.95;letter-spacing:-.06em;margin-left:-.05em;padding-top:.06em}
+h1 span{display:block}
+h2{text-wrap:balance;font-weight:500;font-size:clamp(21px,2.5vw,36px);line-height:1.2;letter-spacing:-.015em;max-width:15em;position:relative;z-index:2}
+.scene{position:relative;z-index:2}
+.pin{padding:12vh 5vw;text-align:center}
+.lead,.tail{display:block;max-width:31em;margin:0 auto;font-size:clamp(18px,1.9vw,27px);line-height:1.42;text-wrap:balance}
+.big{display:block;font-weight:700;font-size:min(12vw,17vh);line-height:.93;letter-spacing:-.05em;margin:.32em auto;max-width:9.6em;text-wrap:balance}
+@media (min-width:761px){.big{font-size:min(9.4vw,17vh)}.big.long{font-size:min(7.6vw,14vh);max-width:11.5em}}
+.end{position:relative;z-index:3;background:var(--lamp);color:#15130c;min-height:100vh;min-height:100svh;padding:12vh 5vw;display:flex;flex-direction:column;justify-content:center;gap:1.1em;font-size:clamp(26px,4.3vw,64px);line-height:1.12;letter-spacing:-.03em}
+.end p{max-width:21em;text-wrap:pretty}
+.end p:last-child{font-weight:700}
+/* scroll-driven version */
+.motion #stage{z-index:1}
+.motion .hero{height:170vh}
+.motion .hero{justify-content:flex-start}
+.motion .hero h1{flex:none}
+.motion .hero h2{margin-top:auto;margin-bottom:70vh}
+.motion .scene{height:300vh}
+.motion .pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:linear-gradient(rgba(13,15,17,.92) 22%,rgba(13,15,17,0) 48%)}
+.motion .big i{display:inline-block;font-style:normal;will-change:transform,opacity}
+@media print{#stage{display:none}body,.end{background:#fff;color:#000}.motion .hero,.motion .scene,.motion .pin,.end{height:auto;min-height:0;position:static;background:none}.motion .hero h2{margin-bottom:0}.motion .big i{opacity:1!important;transform:none!important}h1{font-size:60px}.big,.end{font-size:26px}}
+</style>
+</head>
+<body>
+<canvas id="stage" aria-hidden="true"></canvas>
+<main>
+<header class="hero">
+<h1><span>Javno</span> <span>obaveštenje</span></h1>
+<h2>Nerešen poslovni spor i spor oko plaćanja</h2>
+</header>
+<section class="scene"><p class="pin"><span class="lead">Ovaj sajt je prvobitno izrađen za</span> <strong class="big">Swiss Fassade DOO, Beograd,</strong> <span class="tail">čiji je vlasnik i direktor <strong>Midhad Muhović</strong>.</span></p></section>
+<section class="scene"><p class="pin"><span class="lead">Uprkos obimnom radu na izradi, višestrukim izmenama, dodatnim zahtevima u vezi sa dizajnom i obećanjima o daljoj nadoknadi, programer navodi da</span> <strong class="big">prvobitni dogovor o plaćanju i dalje nije ispunjen.</strong></p></section>
+<section class="scene"><p class="pin"><span class="lead">Nakon što je obavljen znatan deo posla na izradi, klijent je saopštio da je izabran drugi programer, a zatim je tražio dodatni rad</span> <strong class="big">bez garancije da će preostali iznos biti plaćen.</strong></p></section>
+<section class="scene"><p class="pin"><span class="lead">Na osnovu ovog neposrednog poslovnog iskustva, programer</span> <strong class="big long">ne može da preporuči Swiss Fassade DOO kao pouzdanog poslovnog partnera.</strong></p></section>
+<section class="end">
+<p>Ova izjava odražava lično poslovno iskustvo programera i ne predstavlja utvrđenje da je počinjena prevara.</p>
+<p>Ovim domenom se upravlja nezavisno i on ne predstavlja zvanični sajt firme Swiss Fassade DOO.</p>
+</section>
+</main>
+<script src="assets/scene.js"></script>
+</body>
+</html>
